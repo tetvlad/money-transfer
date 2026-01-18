@@ -1,0 +1,12 @@
+services:
+  money-transfer-app:
+    build: .
+    ports:
+      - "5500:5500"
+    volumes:
+      - ./logs:/app/logs
+    networks:
+      - money-network
+
+networks:
+  money-network:

@@ -1,0 +1,28 @@
+@startuml
+skinparam componentStyle uml2
+
+actor "Пользователь" as User
+component "Веб-браузер\n(Frontend)" as Browser
+
+package "Docker Host" {
+    package "Docker Container" {
+        component "Money Transfer Service\n(Spring Boot)" as App {
+            [TransferController]
+            [TransferService]
+            [TransferRepository]
+        }
+    }
+    file "money-transfer.log" as LogFile
+}
+
+cloud "GitHub Pages" as GitHub
+
+User ..> Browser : Использование UI
+Browser <.. GitHub : Загрузка статики (JS/HTML)
+Browser --> [TransferController] : REST API (JSON)\nPOST /transfer\nPOST /confirmOperation
+
+[TransferController] --> [TransferService]
+[TransferService] --> [TransferRepository] : Сохранение операции
+[TransferService] ..> LogFile : Запись транзакции
+
+@enduml
