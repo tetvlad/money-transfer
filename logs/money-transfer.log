@@ -1,0 +1,9 @@
+2026-02-09T10:57:33.780+03:00  INFO 40908 --- [main] r.n.m.MoneyTransferApplication           : Starting MoneyTransferApplication using Java 17.0.17 with PID 40908 (C:\Users\v.tetcoshvili\IdeaProjects\money-transfer\build\classes\java\main started by v.tetcoshvili in C:\Users\v.tetcoshvili\IdeaProjects\money-transfer)
+2026-02-09T10:57:33.790+03:00  INFO 40908 --- [main] r.n.m.MoneyTransferApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-02-09T10:57:35.558+03:00  INFO 40908 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 5500 (http)
+2026-02-09T10:57:35.743+03:00  INFO 40908 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-09T10:57:35.744+03:00  INFO 40908 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.50]
+2026-02-09T10:57:35.948+03:00  INFO 40908 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-09T10:57:35.951+03:00  INFO 40908 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2084 ms
+2026-02-09T10:57:36.779+03:00  INFO 40908 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 5500 (http) with context path '/'
+2026-02-09T10:57:36.797+03:00  INFO 40908 --- [main] r.n.m.MoneyTransferApplication           : Started MoneyTransferApplication in 4.046 seconds (process running for 5.279)

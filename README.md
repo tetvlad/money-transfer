@@ -87,14 +87,14 @@
 *   [https://serp-ya.github.io/card-transfer/](https://serp-ya.github.io/card-transfer/)
 *   Бэкенд запущен на `localhost:5500`, согласно условию:
 
-![img_2.png](img_2.png)
+![img_2.png](images/img_2.png)
 
 ### Примеры запросов
 ## PostMan
 
 **1. Перевод**
 
-![img.png](img.png)
+![img.png](images/img.png)
 
 ***41f6a286-3152-44c2-a117-e10877a38ba1***
 ```java
@@ -102,12 +102,12 @@
 ```
 Успешная отправка:
 
-![img_5.png](img_5.png)
+![img_5.png](images/img_5.png)
 
 
 **2. Подтверждение**
 
-![img_1.png](img_1.png)
+![img_1.png](images/img_1.png)
 
 ***41f6a286-3152-44c2-a117-e10877a38ba1***
 ```java
@@ -115,13 +115,42 @@
 ```
 **3.Примеры ошибок**
 
-![img_3.png](img_3.png)
+![img_3.png](images/img_3.png)
 
-![img_4.png](img_4.png)
+![img_4.png](images/img_4.png)
 
 
 **Схема приложений**
 
 Схему приложений реализована в PlantUml
 
-![Схема архитектуры](architecture.png)
+![Схема архитектуры](images/architecture.png)
+
+### Дополнительные тесты после получения обратной связи от Ментора:
+
+#### Успешный перевод если есть баланс (Test1)
+
+![test1.png](images/test1.png)
+
+#### Подтверждение перевода (Test2)
+
+![test2.png](images/test2.png)
+
+- результат из консоли в логах:
+###### 1111111111111111 | To: 2222222222222222 | Amount: 10000 RUR | Commission: 150.0 | BalanceFrom: 989850 | BalanceTo: 510000
+
+#### Недостаточно средств (Test3)
+
+![test3.png](images/test3.png)
+
+- результат из консоли в логах:
+
+###### 2026-02-09T11:46:29.279+03:00 ERROR 40908 --- [io-5500-exec-10] r.n.m.service.TransferService            : Insufficient funds on card: 1111111111111111. Balance: 989850, Required: 20300000
+
+#### Неверный CVV (Test4)
+
+![test4.png](images/test4.png)
+
+- результат из консоли в логах:
+
+###### 2026-02-09T11:48:58.494+03:00 ERROR 40908 --- [nio-5500-exec-2] r.n.m.service.TransferService            : Invalid CVV for card: 1111111111111111
